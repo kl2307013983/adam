@@ -1,0 +1,9 @@
+$ pnpm run build
+
+> shadcnui@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+src/components/ui/calendar.tsx(42,9): error TS2353: Object literal may only specify known properties, and 'IconLeft' does not exist in type 'Partial<CustomComponents>'.
+src/lib/api.ts(127,21): error TS2345: Argument of type 'number' is not assignable to parameter of type 'string'.
+vite.config.ts(2,19): error TS2307: Cannot find module '@vitejs/plugin-react' or its corresponding type declarations.
+ ELIFECYCLE  Command failed with exit code 1.
